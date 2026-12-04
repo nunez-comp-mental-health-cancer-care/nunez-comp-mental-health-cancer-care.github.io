@@ -10,6 +10,14 @@ organizations:
   url: ""
 bio: 
 interests:
+education:
+  courses:
+  - course: PhD in Social Psychology
+    institution: University of Melbourne
+    year:
+  - course: Hons BSc in Psychology
+    institution: University of Toronto Mississauga
+    year:
 social:
 - icon: envelope
   icon_pack: fas

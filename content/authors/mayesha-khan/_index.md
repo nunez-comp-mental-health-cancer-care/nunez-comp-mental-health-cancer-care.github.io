@@ -16,11 +16,8 @@ education:
     institution: University of British Columbia
     year:
 social:
-- icon: envelope
-  icon_pack: fas
-  link: 'mailto:mayesha.khan@ubc.ca'
 email: ""
 highlight_name: false
 user_groups:
-- Lab Leadership
+- Alumni
 ---
