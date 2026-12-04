@@ -1,5 +1,6 @@
 ---
 title: "Florence Kalia"
+postnominals: "BPSc"
 authors:
 - "florence-kalia"
 superuser: false
@@ -12,9 +13,8 @@ bio:
 interests:
 education:
   courses:
-  - course: 
+  - course: Bachelor of Pharmaceutical Sciences
     institution: University of British Columbia
-    year:
 social:
 - icon: github
   icon_pack: fab

@@ -1,5 +1,6 @@
 ---
 title: "Jonathan Guan"
+postnominals: "BHSc"
 authors:
 - "jonathan-guan"
 superuser: false

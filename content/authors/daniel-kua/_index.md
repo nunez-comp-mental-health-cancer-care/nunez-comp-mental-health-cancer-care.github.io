@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Daniel Kua"
+postnominals: "BSc"
 
 # Username (this should match the folder name and the name on publications)
 authors:
@@ -20,6 +21,11 @@ organizations:
 
 # Short bio (displayed in user profile at end of posts)
 bio: 
+
+education:
+  courses:
+  - course: BSc in Mathematics
+    institution: University of British Columbia
 
 email: ""
 highlight_name: false

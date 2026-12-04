@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Maryam Kamal"
+postnominals: "PhD"
 
 # Username (this should match the folder name and the name on publications)
 authors:

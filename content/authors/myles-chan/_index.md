@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Myles Chan"
+postnominals: "BSc"
 
 # Username (this should match the folder name and the name on publications)
 authors:

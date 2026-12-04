@@ -1,5 +1,6 @@
 ---
 title: "Kal Samarasinghe"
+postnominals: "MD"
 authors:
 - "kal-samarasinghe"
 superuser: false

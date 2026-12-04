@@ -1,5 +1,6 @@
 ---
 title: "Daniel Skubleny"
+postnominals: "MD, PhD"
 authors:
 - "daniel-skubleny"
 superuser: false

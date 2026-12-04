@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Hannah Salcudean"
+postnominals: "MS"
 
 # Username (this should match the folder name and the name on publications)
 authors:

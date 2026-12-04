@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Jiao (Zejiao) Zeng"
+postnominals: "MSc"
 
 # Username (this should match the folder name and the name on publications)
 authors:

@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Benedikt Rohr"
+postnominals: "BA"
 
 # Username (this should match the folder name and the name on publications)
 authors:
@@ -26,9 +27,8 @@ interests:
 
 education:
   courses:
-  - course: 
+  - course: BA in Psychology and Geography
     institution: University of British Columbia
-    year:
 
 # Social/Academic Networking
 social:

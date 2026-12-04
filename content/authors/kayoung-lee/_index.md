@@ -1,5 +1,6 @@
 ---
 title: "Kayoung Lee"
+postnominals: "MSc"
 authors:
 - "kayoung-lee"
 superuser: false

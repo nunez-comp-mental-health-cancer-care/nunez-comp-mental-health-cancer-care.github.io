@@ -1,5 +1,6 @@
 ---
 title: "Louisa Edwards"
+postnominals: "PhD"
 authors:
 - "louisa-edwards"
 superuser: false

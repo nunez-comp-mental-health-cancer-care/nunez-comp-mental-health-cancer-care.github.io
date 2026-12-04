@@ -1,6 +1,7 @@
 ---
 # Display name
 title: "Andrew Loe"
+postnominals: "BSc"
 
 # Username (this should match the folder name and the name on publications)
 authors:

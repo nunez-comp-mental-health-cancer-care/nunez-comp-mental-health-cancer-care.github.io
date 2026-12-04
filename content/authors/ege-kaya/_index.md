@@ -1,5 +1,6 @@
 ---
 title: "Ege Kaya"
+postnominals: "BSc"
 authors:
 - "ege-kaya"
 superuser: false

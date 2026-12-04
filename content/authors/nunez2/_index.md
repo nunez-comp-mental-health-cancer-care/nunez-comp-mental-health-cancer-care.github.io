@@ -1,5 +1,6 @@
 ---
 title: "John-Jose Nunez"
+postnominals: "MD, MSc"
 authors:
 - "Nunez2"
 superuser: false

@@ -1,5 +1,6 @@
 ---
 title: "Irakli Dzneladze"
+postnominals: "MD, PhD"
 authors:
 - "irakli-dzneladze"
 superuser: false
