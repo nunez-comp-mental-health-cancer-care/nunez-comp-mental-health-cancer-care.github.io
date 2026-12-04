@@ -7,8 +7,8 @@ superuser: false
 weight: 3
 role: Clinical Research Fellow
 organizations:
-- name: University of Alberta
-  url: https://www.ualberta.ca/
+- name: ""
+  url: ""
 bio:
 interests:
 - Artificial Intelligence
