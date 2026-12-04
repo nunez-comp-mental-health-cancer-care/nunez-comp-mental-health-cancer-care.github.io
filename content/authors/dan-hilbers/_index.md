@@ -26,9 +26,8 @@ interests:
 
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: BBA (Honours)
+    institution: Wilfrid Laurier University
 
 # Social/Academic Networking
 social:

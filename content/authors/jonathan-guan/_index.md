@@ -12,9 +12,8 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: Bachelor of Health Sciences
+    institution: McMaster University
 social:
 - icon: github
   icon_pack: fab

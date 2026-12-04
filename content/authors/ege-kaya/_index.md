@@ -12,9 +12,8 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: BSc in Computer Engineering
+    institution: Politecnico di Torino
 social:
 - icon: github
   icon_pack: fab

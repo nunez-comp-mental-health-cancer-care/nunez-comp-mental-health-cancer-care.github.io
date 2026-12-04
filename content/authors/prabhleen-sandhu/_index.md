@@ -26,9 +26,8 @@ interests:
 
 education:
   courses:
-  - course: 
+  - course: BSc in Integrated Sciences
     institution: University of British Columbia
-    year:
 
 # Social/Academic Networking
 social:

@@ -26,9 +26,8 @@ interests:
 
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: BSc in Biological Sciences
+    institution: Simon Fraser University
 
 # Social/Academic Networking
 social:

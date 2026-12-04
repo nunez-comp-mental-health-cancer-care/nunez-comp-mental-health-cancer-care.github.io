@@ -12,9 +12,8 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: 
-    year:
+  - course: MSc in Medical Genetics
+    institution: University of British Columbia
 social:
 - icon: github
   icon_pack: fab
