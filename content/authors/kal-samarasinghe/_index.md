@@ -14,7 +14,7 @@ interests:
 - Psychiatry
 education:
   courses:
-  - course: Medical Doctor
+  - course: MD
     institution: University of Alberta
 social:
 - icon: google-scholar

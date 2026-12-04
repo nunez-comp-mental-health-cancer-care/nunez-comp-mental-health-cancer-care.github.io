@@ -28,7 +28,6 @@ interests:
 education:
   courses:
   - course: MSc in Data Science
-  - course: BSc in Statistics
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons

@@ -12,9 +12,7 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: Master of Data Science
 social:
 - icon: envelope
   icon_pack: fas

@@ -34,9 +34,6 @@ education:
   - course: Master of Science (MS), Neuroimaging and Informatics
     institution: University of Southern California
     year:
-  - course: Bachelor of Science (BSc), Combined Major in Science (Computer Science, Life Sciences, Environmental Science)
-    institution: University of British Columbia
-    year:
 
 # Social/Academic Networking
 social:

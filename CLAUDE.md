@@ -203,6 +203,8 @@ Edit `config/_default/menus.yaml` to add/remove/reorder nav links.
 
 **News posts without event photos:** use a 1600x900 white collage of the venue/funder logos or journal covers as `featured.jpg` (2026-11 posts are examples). Space post dates apart; Hugo will not build future-dated posts.
 
+**Education (JJ, 2026-12-04):** list the highest degree only (PhD drops MSc/BSc; a master's drops the BSc). MDs as `MD` (`MD, PhD` where both). Students' and residents' profiles leave education blank; their role line names the program.
+
 **Weight ordering within user groups:**
 - `Team Members (Technical)`: professionals → PhD → MSc → BSc
 - `Team Members (Medical)`: residents → medical students

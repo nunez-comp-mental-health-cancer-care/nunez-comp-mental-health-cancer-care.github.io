@@ -21,6 +21,12 @@ organizations:
 # Short bio (displayed in user profile at end of posts)
 bio: 
 
+education:
+  courses:
+  - course: PhD in Computer Science
+    institution: Sapienza University of Rome
+    year: 2024
+
 email: ""
 highlight_name: false
 
