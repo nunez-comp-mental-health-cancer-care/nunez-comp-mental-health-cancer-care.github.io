@@ -12,9 +12,7 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: University of British Columbia
-    year:
+  - course: MD
 social:
 - icon: github
   icon_pack: fab
