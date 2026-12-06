@@ -3,6 +3,7 @@ title: "John Ferreira"
 authors:
 - "john-ferreira"
 superuser: false
+postnominals: "JD, MBA"
 weight: 7
 role: MSc Student (co-supervised, Asherson Lab, King's College London)
 organizations:
@@ -14,9 +15,12 @@ interests:
 - Pharmacology
 education:
   courses:
-  - course: University of Western Ontario
-  - course: University of Oxford
-  - course: King’s College London
+  - course: JD
+    institution: University of Western Ontario
+  - course: MBA
+    institution: University of Oxford
+  - course: MSc Applied Neuroscience (in progress)
+    institution: King’s College London
 social:
 - icon: github
   icon_pack: fab
