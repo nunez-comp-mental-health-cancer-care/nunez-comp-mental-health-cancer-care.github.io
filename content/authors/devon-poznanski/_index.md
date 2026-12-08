@@ -1,5 +1,6 @@
 ---
 title: "Devon Poznanski"
+postnominals: "MHA"
 authors:
 - "devon-poznanski"
 superuser: false
@@ -12,9 +13,8 @@ bio:
 interests:
 education:
   courses:
-  - course: 
-    institution: 
-    year:
+  - course: Master of Health Administration
+    institution: University of British Columbia
 social:
 - icon: envelope
   icon_pack: fas
